@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landmark Centre Lagos | Conferences, Exhibitions and Weddings on the Atlantic</title>
+<meta name="description" content="Landmark Centre, Victoria Island Annex, Lagos. Over 4,200 square metres of flexible event space across two halls on 9.4 beachfront acres overlooking the Atlantic Ocean. Check your date.">
+<meta property="og:title" content="Landmark Centre Lagos">
+<meta property="og:description" content="Two halls, over 4,200 square metres of flexible event space, on 9.4 beachfront acres in Victoria Island, Lagos.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop">
+<meta name="theme-color" content="#07272b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307272b'/%3E%3Cpath d='M18 14v30h24' stroke='%23ff6b4a' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#07272b; --lagoon:#0e4a4f; --lagoon2:#14666b; --shell:#f3ead8; --sand:#e9dcc3;
+  --coral:#ff6b4a; --coral-d:#e04f30; --mist:#cfe3dd; --white:#fffdf7;
+  --r-card:24px; --r-inner:14px;
+  --shadow:0 1px 2px rgba(7,39,43,.10),0 12px 32px rgba(7,39,43,.16),0 32px 64px rgba(7,39,43,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--ink);color:var(--shell);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.display{font-family:"Bricolage Grotesque",sans-serif;line-height:.98;letter-spacing:-.01em}
+img{max-width:100%;display:block;outline:1px solid oklch(1 0 0/.1);outline-offset:-1px}
+a{color:inherit}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--coral)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;border:1px solid transparent;border-radius:999px;padding:.95rem 1.7rem;font-weight:700;font-size:1rem;text-decoration:none;position:relative;overflow:hidden;transition:transform 150ms ease-out,background-color 200ms ease-out,color 200ms ease-out}
+.btn:active{transform:scale(.96)}
+.btn-coral{background:var(--coral);color:#2b0f08}
+.btn-coral::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);transition:transform 600ms ease-out}
+.btn-ghost{background:transparent;color:var(--shell);border-color:rgba(243,234,216,.45)}
+@media(hover:hover){.btn-coral:hover{background:#ff7d5e}.btn-coral:hover::after{transform:translateX(120%)}.btn-ghost:hover{background:rgba(243,234,216,.12)}}
+
+/* Nav */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(7,39,43,.78);backdrop-filter:blur(14px);border-bottom:1px solid rgba(243,234,216,.14)}
+.nav{max-width:1440px;margin:auto;display:flex;align-items:center;gap:2rem;padding:.85rem 1.5rem}
+.wordmark{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.wordmark span{color:var(--coral)}
+.nav-links{display:flex;gap:1.6rem;margin-left:auto}
+.nav-links button{background:none;border:0;color:var(--mist);font-weight:600;font-size:.95rem;padding:.4rem 0;transition:color 150ms ease-out}
+@media(hover:hover){.nav-links button:hover{color:var(--white)}}
+.nav-cta{margin-left:1rem;padding:.65rem 1.3rem;font-size:.92rem}
+.burger{display:none;margin-left:auto;background:none;border:1px solid rgba(243,234,216,.4);border-radius:10px;width:44px;height:44px;color:var(--shell);font-size:1.2rem}
+.mobile-menu{display:none;flex-direction:column;gap:.4rem;padding:1rem 1.5rem 1.4rem;background:rgba(7,39,43,.97);overscroll-behavior:contain}
+.mobile-menu.open{display:flex}
+.mobile-menu button{background:none;border:0;color:var(--shell);text-align:left;font-weight:600;font-size:1.05rem;padding:.7rem 0;border-bottom:1px solid rgba(243,234,216,.12)}
+.progress{position:fixed;left:0;bottom:0;height:4px;background:var(--coral);width:0;z-index:61}
+
+/* Journey */
+.journey{overflow:hidden}
+.track{display:flex;flex-wrap:nowrap}
+.panel{flex:0 0 100vw;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:7rem clamp(1.4rem,6vw,6rem) 4.5rem;position:relative;overflow:hidden}
+.panel.wide{flex-basis:118vw}
+.panel-inner{max-width:1240px;width:100%;margin:auto;position:relative;z-index:2}
+.panel-num{position:absolute;top:6.2rem;right:clamp(1.4rem,6vw,6rem);font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(3rem,7vw,6rem);color:transparent;-webkit-text-stroke:1.5px rgba(243,234,216,.28);z-index:1}
+h2{font-size:clamp(2.4rem,5.4vw,4.6rem);font-weight:800;margin:.7rem 0 1.1rem;max-width:14ch}
+.lede{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--mist);max-width:56ch}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.photo{border-radius:var(--r-card);overflow:hidden;box-shadow:var(--shadow);border:1px solid transparent;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform 700ms cubic-bezier(.2,0,0,1)}
+@media(hover:hover){.photo:hover img{transform:scale(1.06)}}
+.photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(7,39,43,.82);backdrop-filter:blur(8px);padding:.5rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:2rem}
+.fact{background:rgba(243,234,216,.07);border:1px solid rgba(243,234,216,.14);border-radius:20px;padding:1.1rem 1.2rem}
+.fact b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.9rem;display:block;color:var(--white);font-variant-numeric:tabular-nums}
+.fact span{font-size:.9rem;color:var(--mist)}
+.ticklist{list-style:none;margin-top:1.4rem;display:grid;gap:.65rem;color:var(--mist)}
+.ticklist li{padding-left:1.7rem;position:relative}
+.ticklist li::before{content:"";position:absolute;left:0;top:.42em;width:.8rem;height:.8rem;border-radius:50%;background:var(--coral)}
+
+/* Cover */
+.cover{padding:0;justify-content:flex-end}
+.cover-bg{position:absolute;inset:0;overflow:hidden}
+.cover-bg img{width:100%;height:100%;object-fit:cover;animation:kenburns 28s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.14) translateX(-1.6%)}}
+.cover-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,39,43,.45),rgba(7,39,43,.08) 40%,rgba(7,39,43,.88) 88%)}
+.cover-content{position:relative;z-index:2;padding:8rem clamp(1.4rem,6vw,6rem) 0;max-width:1440px;width:100%;margin:auto}
+.cover h1{font-size:clamp(3.4rem,11vw,10.5rem);font-weight:800;text-transform:uppercase}
+.cover h1 .thin{display:block;color:transparent;-webkit-text-stroke:2px var(--shell)}
+.cover-sub{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;margin:1.6rem 0 2.2rem}
+.cover-sub p{max-width:52ch;font-size:1.15rem;color:var(--white)}
+.badge-float{display:inline-flex;align-items:center;gap:.6rem;background:rgba(243,234,216,.94);color:var(--ink);font-weight:700;padding:.7rem 1.15rem;border-radius:999px;box-shadow:var(--shadow);animation:bob 4.5s ease-in-out infinite}
+.badge-float i{width:10px;height:10px;border-radius:50%;background:var(--coral);animation:pulse 1.8s ease-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,74,.55)}100%{box-shadow:0 0 0 12px rgba(255,107,74,0)}}
+.marquee{position:relative;z-index:2;background:var(--coral);color:#2b0f08;overflow:hidden;padding:.75rem 0;transform:rotate(-1.1deg) scale(1.02);margin-bottom:2.6rem}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:marquee 26s linear infinite;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* Panels colour worlds */
+.p-grounds{background:linear-gradient(135deg,var(--lagoon),var(--ink) 70%)}
+.p-main{background:linear-gradient(135deg,#0b3438,var(--lagoon) 75%)}
+.p-hall2{background:linear-gradient(135deg,var(--ink),#123f3a 80%)}
+.p-rooms{background:linear-gradient(135deg,#0e4a4f,#07272b 75%)}
+.p-events{background:var(--shell);color:var(--ink)}
+.p-events .lede{color:#3d5a5c}
+.p-events .panel-num{-webkit-text-stroke-color:rgba(7,39,43,.25)}
+.p-services{background:linear-gradient(135deg,#123f3a,var(--ink) 80%)}
+.p-book{background:linear-gradient(135deg,var(--lagoon),var(--ink) 78%)}
+
+/* Event filter cards */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.8rem 0}
+.chip{border:1.5px solid rgba(7,39,43,.35);background:transparent;color:var(--ink);border-radius:999px;padding:.55rem 1.15rem;font-weight:700;transition:background-color 200ms ease-out,color 200ms ease-out,transform 150ms ease-out}
+.chip:active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--shell);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{background:var(--white);border-radius:var(--r-card);padding:10px;box-shadow:0 1px 2px rgba(7,39,43,.08),0 14px 34px rgba(7,39,43,.12);border:1px solid transparent;transition:opacity 300ms ease-out,transform 300ms ease-out}
+.card.hide{display:none}
+.card .photo{border-radius:var(--r-inner);box-shadow:none}
+.card .photo img{aspect-ratio:16/10}
+.card-body{padding:1rem .7rem .7rem}
+.card h3{font-size:1.3rem;margin-bottom:.4rem}
+.card p{color:#3d5a5c;font-size:.96rem}
+.card button{margin-top:.9rem;background:none;border:0;color:var(--coral-d);font-weight:800;padding:0}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;margin-top:2rem}
+.service{background:rgba(243,234,216,.07);border:1px solid rgba(243,234,216,.15);border-radius:var(--r-card);padding:1.5rem}
+.service h3{font-size:1.25rem;margin-bottom:.5rem;color:var(--white)}
+.service p{color:var(--mist);font-size:.97rem}
+
+/* FAQ + booking */
+.book-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,4.5vw,4.5rem);align-items:start}
+.faq{margin-top:1.6rem;display:grid;gap:.7rem}
+.faq-item{border:1px solid rgba(243,234,216,.18);border-radius:18px;background:rgba(243,234,216,.05);overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;gap:1rem;align-items:center;background:none;border:0;color:var(--white);font-weight:700;text-align:left;padding:1rem 1.2rem}
+.faq-q .plus{color:var(--coral);font-size:1.3rem;transition:transform 300ms ease-out;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows 350ms cubic-bezier(.2,0,0,1)}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--mist);font-size:.97rem}
+form.enquiry{background:var(--shell);color:var(--ink);border-radius:28px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow);border:1px solid transparent}
+form.enquiry h3{font-size:1.7rem;margin-bottom:.3rem}
+form.enquiry .hint{color:#3d5a5c;font-size:.95rem;margin-bottom:1.3rem}
+.field{margin-bottom:1.05rem}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.4rem}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--white);border:1.5px solid rgba(7,39,43,.35);border-radius:12px;padding:.8rem .95rem}
+textarea{resize:vertical;min-height:74px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.type-picker{display:flex;flex-wrap:wrap;gap:.5rem}
+.type-picker .chip{padding:.5rem 1rem;font-size:.93rem}
+.stepper{display:flex;align-items:center;gap:.8rem}
+.stepper button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(7,39,43,.35);background:var(--white);font-size:1.3rem;font-weight:800;transition:transform 150ms ease-out}
+.stepper button:active{transform:scale(.96)}
+.stepper output{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.6rem;min-width:5.5ch;text-align:center;font-variant-numeric:tabular-nums}
+.summary{background:rgba(14,74,79,.09);border:1px dashed rgba(14,74,79,.45);border-radius:16px;padding:1rem 1.15rem;font-size:.95rem;margin:1.2rem 0}
+.summary b{color:var(--lagoon)}
+.ref{font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.submit{width:100%;justify-content:center;font-size:1.05rem}
+.form-note{font-size:.86rem;color:#3d5a5c;margin-top:.8rem;text-align:center}
+.confirm{display:none;margin-top:1rem;background:#e2f0e4;border:1px solid #9dc4a4;color:#1d4a26;border-radius:14px;padding:1rem 1.15rem;font-weight:600}
+.confirm.show{display:block}
+.error{color:#b3261e;font-weight:700;font-size:.9rem;margin-top:.6rem;display:none}
+.error.show{display:block}
+
+footer{background:#04181b;padding:4rem clamp(1.4rem,6vw,6rem) 2.4rem}
+.foot{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2.2rem}
+footer h3{font-size:1.5rem;margin-bottom:.7rem}
+footer p,footer a{color:var(--mist)}
+footer a{text-decoration:none}
+@media(hover:hover){footer a:hover{color:var(--white);text-decoration:underline}}
+.foot-base{max-width:1240px;margin:2.6rem auto 0;padding-top:1.4rem;border-top:1px solid rgba(243,234,216,.15);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--mist);font-size:.92rem}
+.float-cta{position:fixed;right:1.1rem;bottom:1.1rem;z-index:59;box-shadow:var(--shadow)}
+
+@media(max-width:900px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:block}
+  .track{flex-direction:column}
+  .panel,.panel.wide{flex:none;width:100%;min-height:auto;padding-top:6rem}
+  .cover{min-height:100svh}
+  .split,.book-grid{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .panel-num{top:4.6rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .cover-bg img,.marquee-track,.badge-float,.badge-float i{animation:none}
+  .track{flex-direction:column}
+  .panel,.panel.wide{flex:none;width:100%;min-height:auto}
+  .cover{min-height:100svh}
+  *,*::before,*::after{transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="#" data-goto="0">LANDMARK<span>.</span></a>
+    <div class="nav-links">
+      <button data-goto="1">The Grounds</button>
+      <button data-goto="2">Main Hall</button>
+      <button data-goto="3">Hall 2</button>
+      <button data-goto="5">Events</button>
+      <button data-goto="6">Services</button>
+    </div>
+    <button class="btn btn-coral nav-cta" data-goto="7">Check your date</button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <button data-goto="1">The Grounds</button>
+    <button data-goto="2">Main Hall</button>
+    <button data-goto="3">Hall 2</button>
+    <button data-goto="4">Rooms</button>
+    <button data-goto="5">Events</button>
+    <button data-goto="6">Services</button>
+    <button data-goto="7">Check your date</button>
+  </div>
+</header>
+
+<main>
+<section class="journey" id="journey" aria-label="A sideways walk through Landmark Centre">
+<div class="track" id="track">
+
+  <!-- 0 Cover -->
+  <article class="panel cover" data-panel>
+    <div class="cover-bg"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1920&auto=format&fit=crop" alt="A grand event hall set for a celebration"></div>
+    <div class="cover-shade"></div>
+    <div class="cover-content">
+      <p class="eyebrow">Victoria Island Annex, Lagos</p>
+      <h1>Land<span class="thin">mark</span></h1>
+      <div class="cover-sub">
+        <p>Conferences, exhibitions and weddings on 9.4 beachfront acres overlooking the Atlantic Ocean. Keep scrolling and walk the venue sideways, hall by hall.</p>
+        <span class="badge-float"><i></i>Over 4,200 sqm of event space</span>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+      <span>Conferences</span><span>Exhibitions</span><span>Weddings</span><span>Banquets</span><span>Concerts</span><span>Car Shows</span><span>Trade Fairs</span><span>Atlantic Beachfront</span>
+    </div></div>
+  </article>
+
+  <!-- 1 Grounds -->
+  <article class="panel p-grounds" data-panel>
+    <span class="panel-num">01</span>
+    <div class="panel-inner split">
+      <div>
+        <p class="eyebrow">The Grounds</p>
+        <h2>Nine acres by the ocean</h2>
+        <p class="lede">Landmark Centre sits on the grounds of Landmark Village, a beachfront location overlooking the Atlantic Ocean in Victoria Island, the heart of the Lagos business district. The Centre describes the location as easily accessible from anywhere in the city, with an established commitment to environmental and social sustainability.</p>
+        <div class="facts">
+          <div class="fact"><b><span data-count="9.4" data-decimals="1">9.4</span></b><span>acres of beachfront grounds</span></div>
+          <div class="fact"><b><span data-count="4200">4,200</span>+</b><span>square metres of flexible event space</span></div>
+          <div class="fact"><b><span data-count="2">2</span></b><span>halls, both sub-dividable</span></div>
+          <div class="fact"><b><span data-count="4">4</span></b><span>green rooms across the hall</span></div>
+        </div>
+      </div>
+      <figure class="photo"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400&auto=format&fit=crop" alt="Atlantic shoreline with clear water"><figcaption>The Atlantic, on the doorstep</figcaption></figure>
+    </div>
+  </article>
+
+  <!-- 2 Main Hall -->
+  <article class="panel p-main" data-panel>
+    <span class="panel-num">02</span>
+    <div class="panel-inner split">
+      <figure class="photo"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1400&auto=format&fit=crop" alt="A large conference audience facing a stage"><figcaption>The main hall, set for a conference</figcaption></figure>
+      <div>
+        <p class="eyebrow">The Main Hall</p>
+        <h2>2,230 square metres, one room</h2>
+        <p class="lede">The main hall carries 2,230 square metres of event space, with a further 520 square metres of conference and meeting rooms. The whole space is sub-dividable and can be configured into separate venues for smaller exhibitions, banquets and conferences.</p>
+        <ul class="ticklist">
+          <li>Power connections at 8 metre intervals, through an underground electrical cabling network</li>
+          <li>Ceilings and floors built for heavy industrial and commercial exhibits and car shows</li>
+          <li>A large roller shutter door for vehicle access into the hall</li>
+        </ul>
+        <p style="margin-top:1.6rem"><button class="btn btn-coral" data-enquire="Conference">Enquire about the main hall</button></p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 3 Hall 2 -->
+  <article class="panel p-hall2" data-panel>
+    <span class="panel-num">03</span>
+    <div class="panel-inner split">
+      <div>
+        <p class="eyebrow">Hall 2, opened January 2017</p>
+        <h2>A second hall, 1,452 more metres</h2>
+        <p class="lede">Hall 2 was inaugurated in January 2017 and adds 1,452 square metres of exhibition and event space. Run one event across both halls, or two events side by side, each in its own configured venue.</p>
+        <div class="facts">
+          <div class="fact"><b>1,452</b><span>square metres in Hall 2</span></div>
+          <div class="fact"><b>2017</b><span>the year Hall 2 opened</span></div>
+          <div class="fact"><b>520</b><span>square metres of meeting rooms</span></div>
+        </div>
+        <p style="margin-top:1.6rem"><button class="btn btn-ghost" data-enquire="Exhibition">Enquire about Hall 2</button></p>
+      </div>
+      <figure class="photo"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?q=80&w=1400&auto=format&fit=crop" alt="Exhibition stands and visitors on a show floor"><figcaption>Exhibition floor, stands up</figcaption></figure>
+    </div>
+  </article>
+
+  <!-- 4 Rooms -->
+  <article class="panel p-rooms" data-panel>
+    <span class="panel-num">04</span>
+    <div class="panel-inner split">
+      <figure class="photo"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1400&auto=format&fit=crop" alt="A meeting room set around a long table"><figcaption>Breakout and meeting rooms</figcaption></figure>
+      <div>
+        <p class="eyebrow">Rooms Behind the Hall</p>
+        <h2>Green rooms, bridal rooms, backstage</h2>
+        <p class="lede">Up to four green rooms sit at both ends of the hall, built to serve as changing rooms, bridal preparation rooms, organiser offices and concert backstage areas. The 520 square metres of conference and meeting rooms handle breakouts and smaller sessions alongside the main event.</p>
+        <ul class="ticklist">
+          <li>Bridal preparation away from the guest floor</li>
+          <li>Organiser offices at both ends of the hall</li>
+          <li>Backstage space for concerts and shows</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5 Events -->
+  <article class="panel wide p-events" data-panel>
+    <span class="panel-num">05</span>
+    <div class="panel-inner">
+      <p class="eyebrow">What Happens Here</p>
+      <h2>Pick your kind of day</h2>
+      <p class="lede">Banquets, exhibitions and conferences are the Centre's own words for its work, and the halls also take weddings, concerts and car shows. Filter by your event, then start an enquiry with the type already chosen.</p>
+      <div class="filters" role="group" aria-label="Filter event types">
+        <button class="chip" data-filter="all" aria-pressed="true">All events</button>
+        <button class="chip" data-filter="conference" aria-pressed="false">Conferences</button>
+        <button class="chip" data-filter="exhibition" aria-pressed="false">Exhibitions</button>
+        <button class="chip" data-filter="wedding" aria-pressed="false">Weddings</button>
+        <button class="chip" data-filter="banquet" aria-pressed="false">Banquets</button>
+      </div>
+      <div class="cards">
+        <article class="card" data-kind="conference">
+          <figure class="photo"><img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=1000&auto=format&fit=crop" alt="Conference stage with a speaker"><figcaption>Conferences</figcaption></figure>
+          <div class="card-body"><h3>Conferences</h3><p>Main hall for the keynote, 520 square metres of meeting rooms for breakouts, green rooms for speakers.</p><button data-enquire="Conference">Start a conference enquiry</button></div>
+        </article>
+        <article class="card" data-kind="exhibition">
+          <figure class="photo"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?q=80&w=1000&auto=format&fit=crop" alt="Trade exhibition floor"><figcaption>Exhibitions</figcaption></figure>
+          <div class="card-body"><h3>Exhibitions</h3><p>Power every 8 metres, floors built for heavy exhibits, and a roller shutter door for vehicles and freight.</p><button data-enquire="Exhibition">Start an exhibition enquiry</button></div>
+        </article>
+        <article class="card" data-kind="wedding">
+          <figure class="photo"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1000&auto=format&fit=crop" alt="Wedding reception tables under warm light"><figcaption>Weddings</figcaption></figure>
+          <div class="card-body"><h3>Weddings</h3><p>A beachfront setting, a bridal preparation room of your own, and in-house catering from Landmark Astoria.</p><button data-enquire="Wedding">Start a wedding enquiry</button></div>
+        </article>
+        <article class="card" data-kind="banquet">
+          <figure class="photo"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1000&auto=format&fit=crop" alt="Banquet tables set for dinner"><figcaption>Banquets</figcaption></figure>
+          <div class="card-body"><h3>Banquets</h3><p>Sub-divide the halls to fit the guest list, with menus from Continental to Chinese to African dishes.</p><button data-enquire="Banquet">Start a banquet enquiry</button></div>
+        </article>
+      </div>
+    </div>
+  </article>
+
+  <!-- 6 Services -->
+  <article class="panel p-services" data-panel>
+    <span class="panel-num">06</span>
+    <div class="panel-inner">
+      <p class="eyebrow">In-House Services</p>
+      <h2>The team already on site</h2>
+      <p class="lede">The Centre works with dedicated in-house suppliers, so stands, catering and logistics can be arranged without bringing every contractor in from outside.</p>
+      <div class="service-grid">
+        <article class="service"><h3>African Exhibition Services</h3><p>The dedicated in-house supplier for general exhibition, electrical, branding and AV services, with over 30 years in the exhibition business. Stands, shell schemes, furniture and electrical hire, stage and sound, printing and branding.</p></article>
+        <article class="service"><h3>Landmark Astoria Catering</h3><p>A large in-house catering facility operated by Landmark Astoria, with food prepared on site. Menus run from Continental to Chinese to African dishes, with bespoke menus built with you.</p></article>
+        <article class="service"><h3>Global Event Logistics</h3><p>GEL specialises in logistics for events all over the globe, including transportation, customs clearance and on-site handling for exhibition freight.</p></article>
+        <article class="service"><h3>The Landmark Hotel</h3><p>A luxury style lodge on the 7th floor of Landmark Towers, overlooking the Atlantic Ocean and the new Eko Atlantic city, in the same environment as the Centre.</p></article>
+      </div>
+    </div>
+  </article>
+
+  <!-- 7 FAQ + Booking -->
+  <article class="panel wide p-book" data-panel id="book">
+    <span class="panel-num">07</span>
+    <div class="panel-inner book-grid">
+      <div>
+        <p class="eyebrow">Check Your Date</p>
+        <h2>End of the walk. Start the enquiry.</h2>
+        <p class="lede">Tell the Centre your event type, preferred date and guest count. Your enquiry opens as a ready to send email to info@landmarklagos.com with a reference code, so the team can reply against it. Prices are confirmed on enquiry, as every configuration is different.</p>
+        <div class="faq">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Where exactly is Landmark Centre?<span class="plus">+</span></button>
+            <div class="faq-a"><div><p>Plot 3 and 4 Water Corporation Road, Victoria Island Annex, Lagos, on the grounds of Landmark Village overlooking the Atlantic Ocean. You can also reach the team on +234 (0)700 777 7777.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Can the halls be split for a smaller event?<span class="plus">+</span></button>
+            <div class="faq-a"><div><p>Yes. The Centre states that the entire space is sub-dividable and can be configured into separate venues for smaller exhibitions, banquets and conferences. Tell the team your guest count and they will propose a configuration.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Is catering handled in house?<span class="plus">+</span></button>
+            <div class="faq-a"><div><p>Landmark Astoria operates the in-house catering facility on site, with menus from Continental to Chinese to African dishes and bespoke menus on request.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">How do I get a price?<span class="plus">+</span></button>
+            <div class="faq-a"><div><p>Prices are confirmed on enquiry, because the hall configuration, date and services change the figure. Send the enquiry with your date and guest count and the team will reply with a quote.</p></div></div>
+          </div>
+        </div>
+      </div>
+      <form class="enquiry" id="enquiryForm" novalidate>
+        <h3>Event enquiry</h3>
+        <p class="hint">Reference <b class="ref" id="refCode">LMC</b>. Nothing is sent until you press send in your email app.</p>
+        <div class="field">
+          <label id="typeLabel">Event type</label>
+          <div class="type-picker" role="group" aria-labelledby="typeLabel" id="typePicker">
+            <button type="button" class="chip" data-type="Conference" aria-pressed="true">Conference</button>
+            <button type="button" class="chip" data-type="Exhibition" aria-pressed="false">Exhibition</button>
+            <button type="button" class="chip" data-type="Wedding" aria-pressed="false">Wedding</button>
+            <button type="button" class="chip" data-type="Banquet" aria-pressed="false">Banquet</button>
+            <button type="button" class="chip" data-type="Concert" aria-pressed="false">Concert</button>
+            <button type="button" class="chip" data-type="Other" aria-pressed="false">Other</button>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="space">Space preference</label>
+            <select id="space"><option>Advise me</option><option>Main Hall</option><option>Hall 2</option><option>Both halls</option><option>Meeting rooms</option></select>
+          </div>
+          <div class="field"><label for="date">Preferred date</label><input type="date" id="date" required></div>
+        </div>
+        <div class="field">
+          <label id="guestLabel">Expected guests</label>
+          <div class="stepper" role="group" aria-labelledby="guestLabel">
+            <button type="button" id="guestMinus" aria-label="Fewer guests">-</button>
+            <output id="guestCount">300</output>
+            <button type="button" id="guestPlus" aria-label="More guests">+</button>
+            <span style="color:#3d5a5c;font-size:.92rem">steps of 50</span>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name" required></div>
+          <div class="field"><label for="contact">Phone or email</label><input id="contact" autocomplete="email" placeholder="How the team replies" required></div>
+        </div>
+        <div class="field"><label for="notes">Anything else (optional)</label><textarea id="notes" placeholder="Setup style, catering, stands, timings"></textarea></div>
+        <div class="summary" id="summary" aria-live="polite"></div>
+        <button class="btn btn-coral submit" type="submit">Send enquiry to Landmark Centre</button>
+        <p class="error" id="formError"></p>
+        <div class="confirm" id="confirmBox"></div>
+        <p class="form-note">Opens your email app addressed to info@landmarklagos.com. Prefer to talk? Call +234 (0)700 777 7777.</p>
+      </form>
+    </div>
+  </article>
+
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <h3>Landmark Centre</h3>
+      <p>Conferences, exhibitions, banquets and weddings on the Atlantic beachfront in Victoria Island, Lagos.</p>
+    </div>
+    <div>
+      <h3>Visit</h3>
+      <p>Plot 3 and 4 Water Corporation Road,<br>Victoria Island Annex, Lagos, Nigeria</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p><a href="mailto:info@landmarklagos.com">info@landmarklagos.com</a><br>
+      <a href="tel:+2347007777777">+234 (0)700 777 7777</a><br>
+      <a href="https://www.instagram.com/landmark_centre/" target="_blank" rel="noopener">Instagram @landmark_centre</a></p>
+    </div>
+    <div>
+      <h3>The Space</h3>
+      <p>Main hall 2,230 sqm, Hall 2 1,452 sqm, meeting rooms 520 sqm. Over 4,200 sqm in total, all sub-dividable.</p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>Sample website built by Villesage</span>
+    <span>Photography is illustrative. Facts from landmarklagos.com.</span>
+  </div>
+</footer>
+
+<button class="btn btn-coral float-cta" data-goto="7">Check your date</button>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var panels = Array.prototype.slice.call(document.querySelectorAll("[data-panel]"));
+  var track = document.getElementById("track");
+  var progress = document.getElementById("progress");
+  var horizontalTween = null, horizontalTrigger = null;
+
+  /* Marquee: duplicate content for a seamless loop */
+  var mq = document.getElementById("marqueeTrack");
+  mq.innerHTML += mq.innerHTML;
+
+  /* Mobile menu */
+  var burger = document.getElementById("burger"), menu = document.getElementById("mobileMenu");
+  burger.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+
+  /* Horizontal journey, desktop and full motion only. Initial states set here in JS,
+     so the page is fully readable if the CDN fails or motion is reduced. */
+  function setupHorizontal(){
+    if (reduced || window.innerWidth <= 900 || !window.gsap || !window.ScrollTrigger) return;
+    gsap.registerPlugin(ScrollTrigger);
+    var distance = function(){ return track.scrollWidth - window.innerWidth; };
+    horizontalTween = gsap.to(track, {
+      x: function(){ return -distance(); },
+      ease: "none",
+      scrollTrigger: {
+        trigger: "#journey", start: "top top",
+        end: function(){ return "+=" + distance(); },
+        pin: true, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1,
+        onUpdate: function(self){ progress.style.width = (self.progress * 100) + "%"; }
+      }
+    });
+    horizontalTrigger = horizontalTween.scrollTrigger;
+    /* Parallax drift on photos as their panel passes */
+    panels.forEach(function(panel){
+      var img = panel.querySelector(".photo img");
+      if (!img) return;
+      gsap.fromTo(img, {xPercent:-4}, {xPercent:4, ease:"none",
+        scrollTrigger:{trigger:panel, containerAnimation:horizontalTween, start:"left right", end:"right left", scrub:true}});
+    });
+    /* Panel content entrances */
+    panels.forEach(function(panel, i){
+      if (i === 0) return;
+      gsap.from(panel.querySelectorAll(".panel-inner > *, .panel-inner .split > *"), {
+        opacity:0, y:26, filter:"blur(4px)", duration:.7, ease:"power3.out", stagger:.08,
+        scrollTrigger:{trigger:panel, containerAnimation:horizontalTween, start:"left 72%"}
+      });
+    });
+  }
+  setupHorizontal();
+
+  /* Navigation: jump to a panel in either mode */
+  function goToPanel(index){
+    menu.classList.remove("open");
+    burger.setAttribute("aria-expanded","false");
+    if (horizontalTrigger) {
+      var total = track.scrollWidth - window.innerWidth;
+      var offset = panels[index].offsetLeft;
+      var frac = total > 0 ? Math.min(offset / total, 1) : 0;
+      var y = horizontalTrigger.start + frac * (horizontalTrigger.end - horizontalTrigger.start);
+      window.scrollTo({top:y, behavior: reduced ? "auto" : "smooth"});
+    } else {
+      panels[index].scrollIntoView({behavior: reduced ? "auto" : "smooth"});
+    }
+  }
+  document.querySelectorAll("[data-goto]").forEach(function(el){
+    el.addEventListener("click", function(e){ e.preventDefault(); goToPanel(parseInt(el.getAttribute("data-goto"),10)); });
+  });
+
+  /* Count-up numbers when the grounds panel is reached */
+  var counted = false;
+  function runCounters(){
+    if (counted) return; counted = true;
+    document.querySelectorAll("[data-count]").forEach(function(el){
+      var target = parseFloat(el.getAttribute("data-count"));
+      var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+      if (reduced) { el.textContent = target.toLocaleString("en-NG",{minimumFractionDigits:decimals}); return; }
+      var start = null;
+      function step(ts){
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / 1400, 1);
+        var val = target * (1 - Math.pow(1 - p, 3));
+        el.textContent = val.toLocaleString("en-NG",{minimumFractionDigits:decimals, maximumFractionDigits:decimals});
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { runCounters(); io.disconnect(); } });
+    }, {threshold:.25});
+    io.observe(panels[1]);
+  } else { runCounters(); }
+
+  /* Event filter */
+  var filterBtns = document.querySelectorAll("[data-filter]");
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      filterBtns.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      var f = btn.getAttribute("data-filter");
+      document.querySelectorAll(".card[data-kind]").forEach(function(card){
+        card.classList.toggle("hide", f !== "all" && card.getAttribute("data-kind") !== f);
+      });
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    });
+  });
+
+  /* FAQ accordion, one open at a time */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var wasOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach(function(i){
+        i.classList.remove("open");
+        i.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if (!wasOpen) { item.classList.add("open"); q.setAttribute("aria-expanded","true"); }
+    });
+  });
+
+  /* Enquiry form */
+  var type = "Conference", guests = 300;
+  var now = new Date();
+  var ref = "LMC-" + String(now.getFullYear()).slice(2) +
+    String(now.getMonth()+1).padStart(2,"0") + String(now.getDate()).padStart(2,"0") +
+    "-" + Math.floor(1000 + Math.random()*9000);
+  document.getElementById("refCode").textContent = ref;
+  var dateInput = document.getElementById("date");
+  dateInput.min = now.toISOString().split("T")[0];
+
+  function setType(t){
+    type = t;
+    document.querySelectorAll("#typePicker .chip").forEach(function(c){
+      c.setAttribute("aria-pressed", c.getAttribute("data-type") === t ? "true" : "false");
+    });
+    updateSummary();
+  }
+  document.querySelectorAll("#typePicker .chip").forEach(function(c){
+    c.addEventListener("click", function(){ setType(c.getAttribute("data-type")); });
+  });
+  document.querySelectorAll("[data-enquire]").forEach(function(btn){
+    btn.addEventListener("click", function(){ setType(btn.getAttribute("data-enquire")); goToPanel(7); });
+  });
+
+  var guestOut = document.getElementById("guestCount");
+  function setGuests(g){
+    guests = Math.max(10, Math.min(10000, g));
+    guestOut.textContent = guests.toLocaleString("en-NG");
+    updateSummary();
+  }
+  document.getElementById("guestMinus").addEventListener("click", function(){ setGuests(guests - 50); });
+  document.getElementById("guestPlus").addEventListener("click", function(){ setGuests(guests + 50); });
+
+  function summaryText(){
+    var d = dateInput.value ? new Date(dateInput.value + "T00:00:00").toLocaleDateString("en-NG",{weekday:"long",day:"numeric",month:"long",year:"numeric"}) : "date to be confirmed";
+    return {date:d};
+  }
+  function updateSummary(){
+    var s = summaryText();
+    document.getElementById("summary").innerHTML =
+      "<b>" + type + "</b> at Landmark Centre, <b>" + document.getElementById("space").value + "</b>, " +
+      "<b>" + s.date + "</b>, about <b>" + guests.toLocaleString("en-NG") + " guests</b>. Reference <b class='ref'>" + ref + "</b>.";
+  }
+  ["space","date","name","contact","notes"].forEach(function(id){
+    document.getElementById(id).addEventListener("input", updateSummary);
+    document.getElementById(id).addEventListener("change", updateSummary);
+  });
+  updateSummary();
+
+  document.getElementById("enquiryForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("name").value.trim();
+    var contact = document.getElementById("contact").value.trim();
+    var err = document.getElementById("formError");
+    if (!name || !contact || !dateInput.value) {
+      err.textContent = "Please add your name, a phone or email, and a preferred date so the team can reply.";
+      err.classList.add("show");
+      return;
+    }
+    err.classList.remove("show");
+    var s = summaryText();
+    var subject = "Event enquiry " + ref + ": " + type + ", " + s.date;
+    var body = [
+      "Hello Landmark Centre team,",
+      "",
+      "I would like to enquire about hosting an event.",
+      "",
+      "Reference: " + ref,
+      "Event type: " + type,
+      "Space preference: " + document.getElementById("space").value,
+      "Preferred date: " + s.date,
+      "Expected guests: " + guests.toLocaleString("en-NG"),
+      "Name: " + name,
+      "Phone or email: " + contact,
+      "Notes: " + (document.getElementById("notes").value.trim() || "None"),
+      "",
+      "Please confirm availability and pricing. Thank you."
+    ].join("\n");
+    var box = document.getElementById("confirmBox");
+    box.textContent = "Your enquiry is ready with reference " + ref + ". Your email app should open now. Press send there and the Landmark Centre team can reply against your reference.";
+    box.classList.add("show");
+    window.location.href = "mailto:info@landmarklagos.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
